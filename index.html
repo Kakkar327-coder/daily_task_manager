@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Task Manager</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- header -->
+        <header class="header">
+            <h1 class="header-title">Daily Task Manager</h1>
+            <p class="header-subtitle">Get stuff done</p>
+        </header>
+
+        <!-- main content area -->
+        <main class="main-content">
+            <!-- where you type tasks -->
+            <section class="input-section">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="taskInput" 
+                        class="task-input" 
+                        placeholder="what do you need to do?"
+                        autocomplete="off"
+                    >
+                    <button id="addBtn" class="add-btn">Add</button>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="active">Not Done</button>
+                    <button class="filter-btn" data-filter="completed">Done</button>
+                </div>
+            </section>
+
+            <!-- shows total tasks and stuff -->
+            <section class="stats-section">
+                <div class="stat-card">
+                    <span class="stat-label">Total Tasks</span>
+                    <span class="stat-value" id="totalTasks">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Completed</span>
+                    <span class="stat-value" id="completedTasks">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Remaining</span>
+                    <span class="stat-value" id="remainingTasks">0</span>
+                </div>
+            </section>
+
+            <!-- task list here -->
+            <section class="tasks-section">
+                <div id="tasksList" class="tasks-list">
+                    <div class="empty-state">
+                        <p>no tasks yet</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- delete done tasks -->
+            <section class="action-section">
+                <button id="clearBtn" class="clear-btn">Clear Completed</button>
+            </section>
+        </main>
+
+        <!-- footer -->
+        <footer class="footer">
+            <p>task manager app | 2026</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
